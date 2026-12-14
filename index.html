@@ -281,7 +281,7 @@ footer .logo{width:100px}
           <a class="btn" href="#products">Our products &amp; services</a>
         </div>
       </div>
-      <div class="shot"><img src="img/hero_mix.jpg" alt="Biomass briquettes stacked beside a sack of pellets, with a press machine behind"></div>
+      <div class="shot"><img src="hero_mix.jpg" alt="Biomass briquettes stacked beside a sack of pellets, with a press machine behind"></div>
     </div>
   </div>
 
@@ -303,8 +303,8 @@ footer .logo{width:100px}
         <a class="btn n" href="#products">See our products</a>
       </div>
       <div class="duo">
-        <figure><div class="photo"><img src="img/chips.jpg" alt="Wood chips and offcuts"></div><figcaption>Wood waste</figcaption></figure>
-        <figure><div class="photo"><img src="img/farm.jpg" alt="Farm field with tractor"></div><figcaption>Agricultural residue</figcaption></figure>
+        <figure><div class="photo"><img src="chips.jpg" alt="Wood chips and offcuts"></div><figcaption>Wood waste</figcaption></figure>
+        <figure><div class="photo"><img src="farm.jpg" alt="Farm field with tractor"></div><figcaption>Agricultural residue</figcaption></figure>
       </div>
     </div>
   </div>
@@ -336,7 +336,7 @@ footer .logo{width:100px}
   </div>
 
   <div class="burn">
-    <div class="photo-side"><img src="img/pellets_fire.jpg" alt="Biomass pellets burning beside fresh pellets and logs"></div>
+    <div class="photo-side"><img src="pellets_fire.jpg" alt="Biomass pellets burning beside fresh pellets and logs"></div>
     <div class="txt">
       <p class="kicker">Performance</p>
       <h2>Dense fuel that burns steadily</h2>
@@ -387,7 +387,7 @@ footer .logo{width:100px}
 <!-- ================= PRODUCTS & SERVICES ================= -->
 <section data-page="products">
   <div class="band hero sub-hero">
-    <img src="img/chips.jpg" alt="">
+    <img src="chips.jpg" alt="">
     <div class="in">
       <div>
         <p class="kicker">Products &amp; services</p>
@@ -401,7 +401,7 @@ footer .logo{width:100px}
   <div class="band" id="fuel">
     <div class="in">
       <div class="prod">
-        <div class="photo"><img src="img/briq_pile.jpg" alt="A pile of T&amp;H biomass briquettes"></div>
+        <div class="photo"><img src="briq_pile.jpg" alt="A pile of T&amp;H biomass briquettes"></div>
         <div>
           <p class="kicker">Product</p>
           <h2>Biomass briquettes</h2>
@@ -415,7 +415,7 @@ footer .logo{width:100px}
         </div>
       </div>
       <div class="prod rev">
-        <div class="photo"><img src="img/pellets_bowl.jpg" alt="Biomass pellets in a wooden bowl"></div>
+        <div class="photo"><img src="pellets_bowl.jpg" alt="Biomass pellets in a wooden bowl"></div>
         <div>
           <p class="kicker">Product</p>
           <h2>Biomass pellets</h2>
@@ -441,8 +441,8 @@ footer .logo{width:100px}
           <a class="btn n" href="#contact">Request a service visit</a>
         </div>
         <div class="duo">
-          <figure><div class="photo"><img src="img/excavator.jpg" alt="Excavator on a work site"></div></figure>
-          <figure><div class="photo"><img src="img/technician.jpg" alt="Engineer working on industrial machinery"></div></figure>
+          <figure><div class="photo"><img src="excavator.jpg" alt="Excavator on a work site"></div></figure>
+          <figure><div class="photo"><img src="technician.jpg" alt="Engineer working on industrial machinery"></div></figure>
         </div>
       </div>
       <div class="svc" id="svcGrid"></div>
@@ -462,7 +462,7 @@ footer .logo{width:100px}
 <!-- ================= CONTACT ================= -->
 <section data-page="contact">
   <div class="band hero sub-hero">
-    <img src="img/excavator.jpg" alt="">
+    <img src="excavator.jpg" alt="">
     <div class="in">
       <div>
         <p class="kicker">Contact &amp; enquiry</p>
@@ -506,7 +506,7 @@ footer .logo{width:100px}
         </div>
       </form>
       <aside class="info">
-        <img src="img/technician.jpg" alt="Engineer at work">
+        <img src="technician.jpg" alt="Engineer at work">
         <div class="body">
           <h3>Reach us directly</h3>
           <dl>
@@ -536,9 +536,9 @@ footer .logo{width:100px}
 <script>
 {
 const what=[
- {h:'Biomass briquettes',p:'Dense logs of compressed wood and farm waste for boilers, furnaces and kilns.',img:'img/briq_pile.jpg',l:'#fuel'},
- {h:'Biomass pellets',p:'Small, uniform pellets for automatic feeders, burners and gasifiers.',img:'img/pellets_bowl.jpg',l:'#fuel'},
- {h:'Heavy machinery servicing',p:'Diagnosis, repair and maintenance by mechanical engineers, on site anywhere in India.',img:'img/excavator.jpg',l:'#service'}
+ {h:'Biomass briquettes',p:'Dense logs of compressed wood and farm waste for boilers, furnaces and kilns.',img:'briq_pile.jpg',l:'#fuel'},
+ {h:'Biomass pellets',p:'Small, uniform pellets for automatic feeders, burners and gasifiers.',img:'pellets_bowl.jpg',l:'#fuel'},
+ {h:'Heavy machinery servicing',p:'Diagnosis, repair and maintenance by mechanical engineers, on site anywhere in India.',img:'excavator.jpg',l:'#service'}
 ];
 document.getElementById('whatCards').innerHTML=what.map(w=>`<div class="card"><div class="media"><img ${w.cut?'class="cut"':''} src="${w.img}" alt="${w.h}"></div><div class="body"><h3>${w.h}</h3><p>${w.p}</p><a class="more" href="${w.l}">Learn more</a></div></div>`).join('');
 
